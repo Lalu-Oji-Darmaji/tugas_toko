@@ -1,4 +1,4 @@
-package com.example.yourapp
+package com.oji.toko
 
 import android.os.Bundle
 import android.widget.Button

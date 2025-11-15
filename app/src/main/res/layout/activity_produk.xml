@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".produk">
+
+    <ImageView
+        android:id="@+id/fotodetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:src="@drawable/img">
+    </ImageView>
+    <TextView
+        android:id="@+id/deskripsinya"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fotodetail"
+        android:layout_marginTop="10dp"
+        android:text="lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore">
+    </TextView>
+
+    <Button
+        android:id="@+id/button_kembali"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/deskripsinya"
+        android:layout_marginTop="10dp"
+        android:text="Kembali"
+        android:backgroundTint="#0495EF">
+
+    </Button>
+</RelativeLayout>

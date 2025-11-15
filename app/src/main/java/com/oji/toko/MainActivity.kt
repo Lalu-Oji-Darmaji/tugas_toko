@@ -1,4 +1,4 @@
-package com.example.yourapp
+package com.oji.toko
 
 import android.content.Intent
 import android.os.Bundle
@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
             shareIntent.putExtra(Intent.EXTRA_SUBJECT, "Bagikan Produk")
             shareIntent.putExtra(
                 Intent.EXTRA_TEXT,
-                "Cek produk keren ini! Rp. 10.000 - Nama Produk"
+                "Cek produk keren ini hanya Rp. 60.000"
             )
             startActivity(Intent.createChooser(shareIntent, "Bagikan via"))
         }
